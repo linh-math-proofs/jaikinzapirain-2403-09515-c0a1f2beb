@@ -1,9 +1,17 @@
 # Free Groups Are Subgroup Rigid over Every Field
 
+[![Palomar Mechanical Preflight](https://github.com/linh-math-proofs/jaikinzapirain-2403-09515-c0a1f2beb/actions/workflows/palomar-preflight.yml/badge.svg)](https://github.com/linh-math-proofs/jaikinzapirain-2403-09515-c0a1f2beb/actions/workflows/palomar-preflight.yml)
+
 **Author:** Linh V. H. Le (ORCID: [0009-0009-4743-5806](https://orcid.org/0009-0009-4743-5806))  
 **Zenodo Archive (Concept DOI):** [https://doi.org/10.5281/zenodo.25033778](https://doi.org/10.5281/zenodo.25033778)  
 **Source Problem:** [arXiv:2403.09515](https://arxiv.org/abs/2403.09515)  
 **Read:** [Overview](OVERVIEW.pdf) · [Research Note](RESEARCH_NOTE.pdf) · [Review Guide](REVIEW_GUIDE.md)
+
+## Quick Idea (Overview)
+
+[![Research Overview](OVERVIEW.png)](OVERVIEW.pdf)
+
+**Download:** [Overview PDF](https://github.com/linh-math-proofs/jaikinzapirain-2403-09515-c0a1f2beb/raw/main/OVERVIEW.pdf) · [Research Note PDF](https://github.com/linh-math-proofs/jaikinzapirain-2403-09515-c0a1f2beb/raw/main/RESEARCH_NOTE.pdf) · [Preview PDFs on Zenodo](https://doi.org/10.5281/zenodo.25033778)
 
 Jaikin-Zapirain proved that a free group F is D_{F_2[F]}-subgroup rigid and L²-subgroup rigid, and conjectured that it is D_{F_p[F]}-subgroup rigid for every odd prime p. We prove this for every field K and every subgroup H ≤ F: the D_{K[F]}-torsion of I_{K[F]}/ᶠI_{K[H]} equals ᶠI_{K[H̃]}/ᶠI_{K[H]} for a unique subgroup H̃ containing H. For finitely generated H, the subgroup H̃ is the largest subgroup containing H of minimal rank; in particular it does not depend on K, which settles both parts of Jaikin-Zapirain's companion conjecture on mod-p L²-Betti numbers. The key new step recognizes subgroup ideals as left ideals that are also coideals, using coefficient slices in a Malcev–Neumann series ring. The main theorem for finitely generated H is checked in Lean.
 
@@ -49,7 +57,7 @@ See [`REVIEW_GUIDE.md`](REVIEW_GUIDE.md) for the verbatim specification, module 
 
 | check | result |
 |---|---|
-| Lean kernel & Comparator | PASS — verified with `lake build`, `leanchecker`, and `lake comparator --paranoid` (`0` `sorry` in proof modules; axioms: `propext`, `Classical.choice`, `Quot.sound`). |
+| Lean kernel & Comparator | PASS — verified with `lake build`, `leanchecker`, and `lake comparator --paranoid` (`0` `sorry` in proof modules; axioms: `propext`, `Quot.sound`, `Classical.choice`). |
 | Static anti-cheating scan | PASS (`files=9 violations=0`) — comment-stripped scan for `sorry`, `admit`, `axiom`, `native_decide`, `implemented_by`, `extern`, `unsafe`, `opaque`, `partial def`, and metaprogramming (`Challenge.lean` target stubs exempt from `sorry` only). |
 | Frozen specification digests | `Challenge.lean` `31e7261d0c4c6048…`, `Defs.lean` `fff55522d9bb5dd8…` (full SHA-256 in [`REVIEW_GUIDE.md`](REVIEW_GUIDE.md)). |
 | GitHub Actions preflight | [`.github/workflows/palomar-preflight.yml`](.github/workflows/palomar-preflight.yml) runs Palomar Mechanical Preflight on `main`. |

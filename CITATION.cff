@@ -10,12 +10,15 @@ authors:
 abstract: "Jaikin-Zapirain proved that a free group F is D_F_2[F]-subgroup rigid and L²-subgroup rigid, and conjectured that it is D_F_p[F]-subgroup rigid for every odd prime p. We prove this for every field K and every subgroup H ≤ F: the D_K[F]-torsion of I_K[F]/ᶠI_K[H] equals ᶠI_K[H̃]/ᶠI_K[H] for a unique subgroup H̃ containing H. For finitely generated H, the subgroup H̃ is the largest subgroup containing H of minimal rank; in particular it does not depend on K, which settles both parts of Jaikin-Zapirain's companion conjecture on mod-p L²-Betti numbers. The key new step recognizes subgroup ideals as left ideals that are also coideals, using coefficient slices in a Malcev–Neumann series ring. The main theorem for finitely generated H is checked in Lean."
 license: "Apache-2.0"
 repository-code: "https://github.com/linh-math-proofs/jaikinzapirain-2403-09515-c0a1f2beb"
-date-released: "2026-12-12"
+date-released: "2026-12-18"
 doi: "10.5281/zenodo.25033778"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25033778"
     description: "Zenodo Concept DOI (always resolves to the latest version)"
+  - type: url
+    value: "https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000080&version=1"
+    description: "Palomar Registry of Lean-verified mathematics (PALOMAR-2026-12-18-000080)"
 keywords:
   - "mathematics"
   - "Lean 4"

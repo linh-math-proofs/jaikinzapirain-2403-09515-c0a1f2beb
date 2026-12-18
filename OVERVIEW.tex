@@ -1,0 +1,92 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{microtype}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage{hyperref}
+\hypersetup{
+  pdftitle={Overview: Free Groups Are Subgroup Rigid over Every Field},
+  pdfauthor={Linh V. H. Le},
+  hidelinks
+}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+\pagestyle{empty}
+
+\begin{document}
+\begin{center}
+{\Large\bfseries Free Groups Are Subgroup Rigid over Every Field}\\[0.3em]
+{\normalsize Overview \quad$\cdot$\quad Linh V. H. Le}
+\end{center}
+
+\textbf{Result.} Let $F$ be a free group of any rank, $K$ any field, and
+$H\le F$ any subgroup. There is a unique subgroup $\widetilde H\ge H$ with
+\[
+\boxed{\;\operatorname{tor}_{\mathcal D_{K[F]}}\bigl(I_{K[F]}/{}^FI_{K[H]}\bigr)
+={}^FI_{K[\widetilde H]}/{}^FI_{K[H]}\;}
+\]
+and for finitely generated $H$ it is the largest subgroup containing $H$
+of minimal rank, independent of $K$. With $K=\mathbb F_p$ this settles
+Conjectures~1 and~2 of Section~4 of A.~Jaikin-Zapirain,
+\emph{Free groups are $L^2$-subgroup rigid} (arXiv:2403.09515, J.~Eur.\
+Math.\ Soc.): mod-$p$ subgroup rigidity for odd $p$, equality of mod-$p$
+and rational $\beta_0$, and torsion-freeness of
+$I_{\mathbb F_p[F]}/{}^FI_{\mathbb F_p[\widetilde H]}$. As a by-product,
+for finitely generated $H$ the formula
+$\beta_1^{K[F]}(I_{K[F]}/{}^FI_{K[H]})=\operatorname{rk}H-\overline\pi(H\le F)$,
+where $\overline\pi(H\le F)$ is the minimal rank of an overgroup of $H$
+in $F$, holds in every characteristic, not only $0$ and $2$.
+
+\textbf{The barrier.} Jaikin-Zapirain's characteristic-two proof counts
+codimension-one submodules of $I_{\mathbb F_2[F]}$ with trivial quotient and
+matches them with index-two subgroups. Over $\mathbb F_p$, $p$ odd, an
+index-two subgroup gives the sign module instead, and the count no longer
+recognizes subgroup ideals.
+
+\textbf{The new mechanism.} First leave $\mathcal D_{K[F]}$ for the
+Malcev--Neumann series ring $\mathcal M=K((F,\prec))$. With
+$L={}^FI_{K[H]}$, let $T\subseteq I_{K[F]}$ be the preimage of
+$\operatorname{tor}_{\mathcal M}(I_{K[F]}/L)$, and set
+$M=I_{K[F]}/T$ and $V=K[F]/T$. A left ideal $T\subseteq I_{K[F]}$ is a
+subgroup ideal exactly when the coproduct $g\mapsto g\otimes g$ descends
+to $V$, since group-like elements of a coalgebra are linearly independent.
+The induced coproduct $K[F]/L\to V\otimes_KV$ sends $T/L$ into
+$M\otimes_KV$. In $\mathcal M$ elements have honest coefficients: for
+$K[F]$-linear $\alpha\colon M\to\mathcal M$ and $K$-linear
+$\lambda\colon V\to K$, the twisted pairings
+$M\otimes_KV\to\mathcal M$,
+$m\otimes v\mapsto\sum_g\alpha(m)_g\,\lambda(g^{-1}v)\,g$,
+are $K[F]$-linear and separate points, so $M\otimes_KV$ is
+$\mathcal M$-torsion-free. The one homological input,
+$\operatorname{Tor}_1^{K[F]}(\mathcal M,M)=0$ for $\mathcal M$-torsion-free
+$M$, follows because well-ordered supports make every anti-diagonal
+coefficient sum finite; this yields $\mathcal M\otimes_{K[F]}(T/L)=0$,
+forcing $T/L\to M\otimes_KV$ to vanish. Property~(P1) of $\mathcal D_{K[F]}$
+then transfers the answer from $\mathcal M$ back to $\mathcal D_{K[F]}$.
+
+\begin{center}
+\begin{tikzpicture}[
+  box/.style={draw,rounded corners,align=center,inner sep=4pt,font=\small,text width=3.6cm},
+  arr/.style={-{Stealth[length=2.2mm]},thick}]
+\node[box] (a) {$\operatorname{Tor}_1(\mathcal M,M)=0$\\ well-ordered supports};
+\node[box,right=0.8cm of a] (b) {coproduct kills $T/L$\\ twisted pairings in $\mathcal M$};
+\node[box,right=0.8cm of b] (c) {$K[F]/T\cong K[F/\widetilde H]$\\ group-likes independent};
+\node[box,below=0.6cm of b] (d) {same torsion over $\mathcal D_{K[F]}$\\ via Property (P1)};
+\draw[arr] (a) -- (b);
+\draw[arr] (b) -- (c);
+\draw[arr] (c) |- (d);
+\end{tikzpicture}
+\end{center}
+
+\textbf{Trust boundary.} A Lean proof, checked with the standard axioms
+only, covers the main theorem for every field, every free group, every
+finitely generated $H$ and every universal division ring of fractions,
+together with its specialization to $\mathbb F_p$, $p$ odd; it reaches
+$\mathcal D_{K[F]}$ through its embedding in $\mathcal M$ rather than
+through (P1). The extension to arbitrary $H$, the minimal-rank
+description of $\widetilde H$, and the Betti-number formulas are proved
+in the Research Note on paper. Archive:
+\url{https://doi.org/10.5281/zenodo.25042515}. Palomar Registry: \href{https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000080&version=1}{\texttt{PALOMAR-2026-12-18-000080}}.
+
+\end{document}

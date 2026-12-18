@@ -4,6 +4,7 @@
 - **Repository:** <https://github.com/linh-math-proofs/jaikinzapirain-2403-09515-c0a1f2beb>
 - **Source problem:** arXiv:2403.09515
 - **Zenodo DOI:** <https://doi.org/10.5281/zenodo.25033778>
+- **Palomar Registry (Lean-verified):** [PALOMAR-2026-12-18-000080](https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000080&version=1)
 - **Canonical files:** [`RESEARCH_NOTE.pdf`](RESEARCH_NOTE.pdf) · [`RESEARCH_NOTE.tex`](RESEARCH_NOTE.tex) · [`CITATION.cff`](CITATION.cff)
 
 ---
@@ -379,7 +380,7 @@ Corollary~(cor:crit) are proved here on paper only.
 
 ## Verification and Acknowledgments
 
-The language models Gemini 4 Carbon, Claude Opus 5.5, and GPT-6 Luna did the heavy lifting on both the proof and the prose; the author claims no mastery of the subject. A computer-checked Lean proof of the main result is archived at <https://doi.org/10.5281/zenodo.25042515>.
+The language models Gemini 4 Carbon, Claude Opus 5.5, and GPT-6 Luna did the heavy lifting on both the proof and the prose; the author claims no mastery of the subject. A computer-checked Lean proof of the main result is archived at <https://doi.org/10.5281/zenodo.25042515>. The formalization is independently verified and registered in the Palomar Registry (`PALOMAR-2026-12-18-000080`, <https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000080&version=1>).
 
 ## References
 
